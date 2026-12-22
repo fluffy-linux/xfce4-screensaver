@@ -1,3 +1,60 @@
+4.20.3 (2026-12-22)
+======
+- I18n: Update po/LINGUAS list
+- Fix link to online docs
+- Remove man pages
+- Specify which components xfce4-screensaver provides
+- Style README as with other Xfce projects
+- manager: Do not nest window recreation on monitor changes
+- gobject-linter: use_g_strlcpy
+- gobject-linter: missing_g_begin_decls
+- theme-manager: Create xscreensaver desktop files in user data dir
+- x11: manager: Suspend jobs while the monitor is powered off
+- I18n: Update po/LINGUAS list
+- Fix heap buffer overflow in xdg_user_dir_lookup_with_fallback()
+- Fix password prompt displacement after resume
+- Trap transient X11 BadWindow on dialog teardown
+- Enforce immediate lock on activation when timeout is zero
+- listener: Fix wrong systemd session id and error handling
+- Fix cppcheck false positive
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_clear_functions
+- gs-manager: Initialize `window` pointer in Wayland sessions
+- I18n: Update po/LINGUAS list
+- Hide caps-lock-warning in unlock dialog text entry
+- cppcheck: Fix leakReturnValNotUsed
+- cppcheck: Fix unsignedLessThanZero
+- cppcheck: Fix unusedVariable
+- cppcheck: Fix duplicateConditionalAssign
+- cppcheck: Fix memleak
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix varFuncNullUB
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix deallocuse
+- cppcheck: Fix redundantInitialization
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix unknownMacro
+- gobject-linter: Fix use_g_steal_pointer
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix missing_implementation
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix signal_canonical_name
+- gobject-linter: Fix missing_autoptr_cleanup
+- Do not compare gboolean to TRUE or FALSE
+- Review use of g_error()
+- Remove dead code
+- build: Bump min required versions
+- Add password reveal toggle to the lock screen password entry
+- gs-lock-plug: SDDM detection support
+- I18n: Update po/LINGUAS list
+- lock-plug: Fix wrong signal handler parameter
+- manager: Fix keyboard leak when recreating windows
+- Translation Updates:
+  Czech, Dutch, French, Georgian, Kazakh, Korean, Lao, Latin, Latvian,
+  Polish, Slovak, Slovenian
+
 4.20.2 (2026-03-02)
 ======
 - lock-plug: Fix wrong conditional
